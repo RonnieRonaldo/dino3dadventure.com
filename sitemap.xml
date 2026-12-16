@@ -1,2 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://dino3dadventure.com/</loc></url><url><loc>https://dino3dadventure.com/privacy.html</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://dino3dadventure.com/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image><image:loc>https://dino3dadventure.com/images/dinosaur-anaglyph-3d-adventure-book-cover.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dino3dadventure.com/images/anaglyph-3d-glasses-introduction-warpy.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dino3dadventure.com/images/time-machine-warning-signs-anaglyph-3d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dino3dadventure.com/images/dinosaur-time-travel-cockpit-anaglyph-3d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dino3dadventure.com/images/brachiosaurus-time-machine-anaglyph-3d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dino3dadventure.com/images/brachiosaurus-prehistoric-lake-anaglyph-3d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dino3dadventure.com/images/brachiosaurus-tropical-river-anaglyph-3d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dino3dadventure.com/images/dilophosaurus-time-machine-anaglyph-3d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dino3dadventure.com/images/dilophosaurus-head-close-up-anaglyph-3d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dino3dadventure.com/images/dilophosaurus-forest-portrait-anaglyph-3d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dino3dadventure.com/images/euoplocephalus-time-machine-anaglyph-3d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dino3dadventure.com/images/euoplocephalus-armored-dinosaur-3d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dino3dadventure.com/images/euoplocephalus-dinosaur-head-close-up-3d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dino3dadventure.com/images/pteranodon-time-machine-anaglyph-3d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dino3dadventure.com/images/pteranodon-flying-reptile-3d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dino3dadventure.com/images/pteranodon-wings-spread-3d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dino3dadventure.com/images/tyrannosaurus-rex-3d-title.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dino3dadventure.com/images/t-rex-dinosaur-anaglyph-3d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dino3dadventure.com/images/warpi-robot-pilot-anaglyph-3d.webp</image:loc></image:image>
+    <image:image><image:loc>https://dino3dadventure.com/images/dinosaur-eyes-anaglyph-3d-farewell.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dino3dadventure.com/3d-dinosaur-pictures</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image><image:loc>https://dino3dadventure.com/images/t-rex-dinosaur-anaglyph-3d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dino3dadventure.com/images/brachiosaurus-prehistoric-lake-anaglyph-3d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dino3dadventure.com/images/dilophosaurus-head-close-up-anaglyph-3d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dino3dadventure.com/images/euoplocephalus-armored-dinosaur-3d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dino3dadventure.com/images/pteranodon-flying-reptile-3d.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dino3dadventure.com/anaglyph-3d-videos</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://dino3dadventure.com/privacy</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+</urlset>
